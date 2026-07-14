@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_optimised_sandpile",
+  "source_file": "The_optimised_version.sas",
+  "source_blob_sha": "0226949f1ae6a84f88351a53ca0d791d7e5c621c",
+  "source_commit": "978df2d144d6045828427f937225eaca330e16c4",
+  "notes": "Vectorized loc-based Abelian sandpile toppling (from The_optimised_version.sas). Grid n reduced 201->41 and the central grain count 400000->2000 so the captured run fits the free hosted tier; the unsupported IML graphics preview call heatmapdisc(Sandpile) is replaced by print Sandpile, which shows the same mod-4 stable configuration. Deterministic (single central seed, no RNG). status ok, exit 0."
+}

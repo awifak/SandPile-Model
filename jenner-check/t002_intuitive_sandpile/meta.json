@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_intuitive_sandpile",
+  "source_file": "The_intuitive_version_Sandpile.sas",
+  "source_blob_sha": "7ea689011697095684d43e8265a9c7193e651ca5",
+  "source_commit": "978df2d144d6045828427f937225eaca330e16c4",
+  "notes": "Naive full-grid-scan Abelian sandpile toppling with print tas (from The_intuitive_version_Sandpile.sas). Grain count reduced 4000->500 so the captured run fits the free hosted tier; the trailing unsupported IML graphics preview call heatmapdisc(Tas) is omitted. Deterministic (single central seed, no RNG). status ok, exit 0."
+}
