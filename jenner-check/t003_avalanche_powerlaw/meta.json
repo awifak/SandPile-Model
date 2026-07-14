@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_avalanche_powerlaw",
+  "source_file": "Random_Sandpile_code.sas",
+  "source_blob_sha": "2b6e4ea677d88138fac41610ffaf444c2efff46f",
+  "source_commit": "978df2d144d6045828427f937225eaca330e16c4",
+  "notes": "Avalanche-size power-law analysis from Random_Sandpile_code.sas. The IML toppling loop (from The_intuitive_version, deterministic) is instrumented to record each grain's avalanche size, then Random_Sandpile_code.sas's analytical tail runs verbatim: call tabulate builds the size distribution, create/append exports it, PROC SGPLOT draws the log-log scatter, and PROC REG fits log_freq_size = log_size (the 1/f-noise power-law exponent). Ngrains=250 for the captured run. The original script's rand('Uniform') random-deposition IML call is not exercised (deterministic central deposition is used instead) so the captured distribution is reproducible. Deterministic. status ok, exit 0."
+}

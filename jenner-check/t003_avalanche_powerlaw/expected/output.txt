@@ -1,0 +1,20 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                           Dependent Variable: log_freq_size                                            
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        13.32185     13.32185     99.60    <.0001
+Error                  16         2.14000      0.13375                    
+Corrected Total        17        15.46185                                 
+
+Root MSE           0.36572    R-Square            0.8616
+Dependent Mean      -3.65678    Adj R-Sq            0.8529
+Coeff Var        -10.00110
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  -1.06110         0.27400     -3.87    0.0013
+LOG_SIZE          1  -0.71704         0.07185     -9.98    <.0001
